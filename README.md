@@ -1,5 +1,7 @@
 # Automatic Essay Scorer
 
+**Developer:** Nandan R K
+
 An end-to-end demo that scores essays using averaged Word2Vec embeddings and an XGBoost regressor. It includes a Flask backend API and a React frontend with a modern UI, dark mode, heuristic POS analysis, and exportable results.
 
 ## Features
