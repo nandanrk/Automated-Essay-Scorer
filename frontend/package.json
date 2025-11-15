@@ -2,7 +2,6 @@
   "name": "automatic-essay-scorer-frontend",
   "version": "1.0.0",
   "description": "Frontend for Automatic Essay Scorer",
-  "author": "Nandan R K",
   "main": "src/index.js",
   "scripts": {
     "start": "react-scripts start",
